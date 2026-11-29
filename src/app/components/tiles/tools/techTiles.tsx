@@ -27,7 +27,7 @@ export default function TechTiles({ name, description, link, image }: TechTilePr
                         {description}
                     </p>
                 </div>
-                <Link href={link} target="_blank" aria-label={`打开 ${name} 官网`}>
+                <Link href={link} target="_blank" rel="noopener noreferrer" aria-label={`打开 ${name} 官网`}>
                     <div className="bg-gray-300 dark:bg-gray-700 w-10 h-10 rounded-full absolute bottom-0 left-0 m-4 flex justify-center items-center hover:ring-4 ring-gray-200 dark:ring-gray-400 transition-all duration-300 group-hover/tile:bg-gray-400 dark:group-hover/tile:bg-gray-600">
                         <Image src={withBasePath("/arrow.svg")} alt="" className="transition-transform duration-300 group-hover/tile:rotate-45" width={20} height={20} />
                     </div>
